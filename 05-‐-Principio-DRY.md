@@ -1,4 +1,4 @@
-Principio DRY.
+
 Don't Repeat Yourself.
 
 * Simplemente es evitar tener duplicidad de código.
