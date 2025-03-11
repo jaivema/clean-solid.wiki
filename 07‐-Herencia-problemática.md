@@ -2,7 +2,6 @@
 
 //06-classes-a
 //
-// PRINCIPIO DE RESPONSABILIDAD ÚNICA //////////////////////////////////////
 // En herencia de clases es complicado de manejar
 
 class Person {
