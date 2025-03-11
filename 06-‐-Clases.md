@@ -1,5 +1,8 @@
 ```javascript
+// PRINCIPIO DE RESPONSABILIDAD ÚNICA //
 type Gender = 'M' | 'F';
+
+// por defecto , si no se declara el acceso, es public
 
 class Person1 {
     public name: string;
@@ -12,8 +15,9 @@ class Person1 {
         this.birthdate = birthdate;
     }
 }
+
 class Person2 {
-    constructor(private name: string, private gender: Gender, private birthdate: Date){}
+    constructor(public name: string, public gender: Gender, public birthdate: Date){}
 }
 
 const newPerson1 = new Person1('Jaime', 'M', new Date('1979-02-09'));
