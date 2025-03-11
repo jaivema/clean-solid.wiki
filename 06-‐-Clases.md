@@ -2,7 +2,7 @@
 // PRINCIPIO DE RESPONSABILIDAD ÚNICA //
 type Gender = 'M' | 'F';
 
-// por defecto , si no se declara el acceso, es public
+// por defecto , si no se declara la propiedad de acceso, es public
 
 class Person1 {
     public name: string;
