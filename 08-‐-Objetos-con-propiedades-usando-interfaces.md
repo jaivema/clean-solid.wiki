@@ -1,5 +1,6 @@
 ```javascript
-
+//06-classes-b
+//
 type Gender = 'M'|'F';
 
 interface PersonProps{
